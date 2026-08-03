@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Especialidades</title>
+  <link rel="preconnect" href="https://www.googleapis.com" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="topbar">
+    <div class="topbar-inner">
+      <h1 id="app-title">Especialidades</h1>
+      <div class="search-box">
+        <input type="search" id="search" placeholder="Buscar archivo…" autocomplete="off" />
+      </div>
+    </div>
+  </header>
+
+  <nav class="breadcrumb" id="breadcrumb" aria-label="Ruta de carpetas"></nav>
+
+  <main id="content" class="content">
+    <div class="state" id="loader">
+      <div class="spinner"></div>
+      <p>Cargando archivos…</p>
+    </div>
+  </main>
+
+  <!-- Visor de vista previa -->
+  <div class="modal" id="viewer" hidden>
+    <div class="modal-backdrop" data-close></div>
+    <div class="modal-body">
+      <div class="modal-head">
+        <span class="modal-title" id="viewer-title"></span>
+        <div class="modal-actions">
+          <a class="btn btn-ghost" id="viewer-open" target="_blank" rel="noopener">Abrir en Drive</a>
+          <button class="btn btn-icon" id="viewer-close" data-close aria-label="Cerrar">✕</button>
+        </div>
+      </div>
+      <div class="modal-frame">
+        <iframe id="viewer-frame" title="Vista previa" allow="autoplay"></iframe>
+      </div>
+    </div>
+  </div>
+
+  <script src="config.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
